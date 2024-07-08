@@ -17,11 +17,11 @@ BONK Matlab dependency manager key features:
 
 #### Page Index
 
-- [user_stories](bonk_user_stories.md)
+- [user_stories](bonk_user_stories)
 
-- [general discussion(needs editing)](b_discussion.md)
+- [general discussion(needs editing)](b_discussion)
 
-- [bonklist.json readme](bonklist_file_readme.md)
+- [bonklist.json readme](bonklist_file_readme)
 
 - [bonklist.json](bonklist.json)
 
@@ -49,7 +49,7 @@ BONK Matlab dependency manager key features:
 BONK Matlab dependency manager. The killer feature we're trying to emulate is cmake fetch content, which takes a list of libraries, their git url, and commit/tag/branch designation, clones the repo to a dependencies folder, and  adds it to a C++ build.  In the best case, it frees the user up from having to think about dependencies at all, since any that are required are installed automatically.
 
 At this point, bonk is a concept looking for the correct implementation. There are numerous design decisions which need to be analyzed to ensure that the core objectives can be satisfied appropriately.   
-[Bonk User Stories](./bonk_user_stories.md)
+[Bonk User Stories](bonk_user_stories)
 
 ## The Problem
 
