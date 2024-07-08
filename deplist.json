@@ -1,5 +1,5 @@
 {
-    "$schema": "bonk_schema.json",
+    "$schema": "depcharge_schema.json",
     "project_name": "ExampleProject",
     "version": "1.0.0",
     "dependencies": [

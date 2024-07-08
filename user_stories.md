@@ -1,8 +1,8 @@
-# BONK User Stories
+# DepCharge User Stories
 
 ### One Dependency per repo
 
-(Target Use Case). All repos are downloaded and added to the path automatically when the bonk script is manually run in the project directory.
+(Target Use Case). All repos are downloaded and added to the path automatically when the DepCharge script is manually run in the project directory.
 
 ### Multiple Dependencies per repo
 

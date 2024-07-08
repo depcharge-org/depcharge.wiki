@@ -1,10 +1,10 @@
-# Creating a bonklist.json Configuration File
+# Creating a deplist.json Configuration File
 
-The `bonklist.json` file is used to specify dependencies for your Matlab project when using the Bonk dependency manager. This README explains how to create and structure this file.
+The `deplist.json` file is used to specify dependencies for your Matlab project when using the DepCharge dependency manager. This README explains how to create and structure this file.
 
 ## Basic Structure
 
-The `bonklist.json` file is a JSON object with the following top-level fields:
+The `deplist.json` file is a JSON object with the following top-level fields:
 
 - `project_name`: (Required) The name of your project.
 - `version`: (Required) The version of your project.
@@ -28,7 +28,7 @@ Each dependency in the `dependencies` array is an object with the following fiel
 
 ## Example
 
-Here's an example `bonklist.json` file:
+Here's an example `deplist.json` file:
 
 ```json
 {

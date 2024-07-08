@@ -1,17 +1,17 @@
 Just a draft that needs review
 
-# Bonk: A Dependency Manager for Matlab
+# DepCharge: A Dependency Manager for Matlab
 
-Bonk is a combination of best practices and a Matlab utility designed to simplify dependency management in Matlab projects. It draws inspiration from CMake and aims to automate the installation and management of project dependencies.
+DepCharge is a combination of best practices and a Matlab utility designed to simplify dependency management in Matlab projects. It draws inspiration from CMake and aims to automate the installation and management of project dependencies.
 
 ## Key Features
 
 1. **Automated Dependency Installation**: 
-   - Users can install all dependencies automatically by running `bonk.m`.
+   - Users can install all dependencies automatically by running `DepCharge.m`.
    - Eliminates the need for manual installation of multiple dependencies.
 
 2. **Dependency Specification**:
-   - Uses a `bonklist.json` file (or potentially an m-file function returning a struct) to specify dependencies.
+   - Uses a `deplist.json` file (or potentially an m-file function returning a struct) to specify dependencies.
    - Includes information such as dependency names, source (git/path/zip), version (tag/commit/branch), and installation options.
 
 3. **Flexible Sourcing**:
@@ -42,17 +42,17 @@ Bonk is a combination of best practices and a Matlab utility designed to simplif
    - Recommends a standard project layout, including a top-level `+project` folder with a unique name.
 
 10. **Update Management**:
-    - Users can update dependencies by pulling new code and running `bonk` again.
+    - Users can update dependencies by pulling new code and running `depcharge` again.
 
 11. **Distribution Support**:
     - Potential feature to automatically package projects for customer distribution.
 
 ## Usage
 
-1. Create a `bonklist.json` file in your project root.
-2. Specify your project's dependencies in the `bonklist.json`.
-3. Run `bonk.m` to automatically install and set up all dependencies.
-4. Update dependencies by pulling new code and re-running `bonk.m`.
+1. Create a `deplist.json` file in your project root.
+2. Specify your project's dependencies in the `deplist.json`.
+3. Run `depcharge.m` to automatically install and set up all dependencies.
+4. Update dependencies by pulling new code and re-running `depcharge.m`.
 
 ## Benefits
 
