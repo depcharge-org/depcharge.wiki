@@ -29,7 +29,7 @@ DepCharge Matlab dependency manager key features:
 
 - Continuum of MATLAB Practices for Project Organization
 
-- MATLAB Best Practices according to DepCharge
+- MATLAB [Best Practices](suggested_best_practices) according to DepCharge
 
   - Project folder layout
   - Project dependency handling
