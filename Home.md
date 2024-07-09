@@ -23,7 +23,7 @@ ___
 
 **Theory**   
 
-- Continuum of MATLAB Practices for Project Organization
+- [MATLAB Project Organization Approaches](MATLAB_project_organization_approaches)
 - MATLAB [Best Practices](suggested_best_practices) according to DepCharge
 
   - Project folder layout
@@ -31,6 +31,8 @@ ___
 - [user_stories](user_stories)
 
 - [general discussion(needs editing)](b_discussion)
+
+- [The Trouble with MATLAB Packages](the_trouble_with_MATLAB_packages)
 
 **Implementation**   
 
