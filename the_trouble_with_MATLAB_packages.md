@@ -4,62 +4,38 @@ MATLAB packages are essential for [managing namespaces](https://www.mathworks.co
 
 
 
-#### Key Deficiencies
-
-1. **Local Import Requirements**:
-   - Import statements are needed within each function context where a shortcut is desired.
-   - This approach leads to repetitive import statements, especially in files with many small functions.
-
-2. **Limited Sibling Function Access**:
-   - Sibling functions and methods within the same file cannot call each other without specifying the full namespace, unless an import statement is used within each local context.
-   - This applies even to methods within the same class, particularly when referencing static methods.
-
-3. **Reduced Code Readability**:
-   - The need to specify full package paths without imports can make code less readable if not managed properly.
-4. **Rigid Directory Structure**: 
-   - As a consequence of these unique deficiencies, changing the package directory structure requires revising the code.
-   - The entire package path must be used when referencing a function, with few exceptions.
-
-
-
-
-
-- Cannot change package directory structure without revising the code.  The entire package path must be used when referencing a function, and there are few exceptions to this. There are exceptions to this, but each has a disadvantage.  This is a major disadvantage of MATLAB packages as compared to other programming languages.
-
-
-
-
-
-## Uniqueness of MATLAB's Approach
+#### Uniqueness of MATLAB's Approach
 
 MATLAB's approach to packages and imports is distinct from most other programming languages:
 
-- Other languages typically allow sibling functions and methods within the same package, module, or namespace to call each other directly without such requirements.
-- Imports are required within each function context, rather than being file-wide or module-wide.
-- This leads to repetition and potential readability issues.
-- 
+- For other languages, when imports are required, their scope is broad, covering an entire file or module.
 
+- In other languages, no import or namespace enumeration is required for sibling functions within the same namespace.
 
-
-
-
-**MATLAB**'s unique approach of requiring imports within each function makes it distinct from other languages where imports are typically file-wide or module-wide.
-
-
-
-
-
-**MATLAB lacks the ability for sibling functions and methods within the same file to call each other without specifying the full namespace unless an import statement is used within each local context.**
-
-- **Comment**: This is relatively unique to MATLAB. In other languages like Java, Python, C++, and C#, sibling functions and methods within the same package or module can typically call each other directly without the need for specifying the full namespace or package path.
-
-
-
-Comment on Uniqueness:
-
-- **Unique to MATLAB**: The need for imports within each local context or the use of full package paths is relatively unique to MATLAB. Other languages allow sibling functions and methods within the same package, module, or namespace to call each other directly without such requirements. This difference can impact the structure and readability of MATLAB code compared to code written in languages like Java, Python, C++, or C#.
+- Other languages minimize the impact of the external directory structure on the code. When there is an impact, IDEs typically automate changes required.
 
   
+
+
+
+#### Key MATLAB Deficiencies
+
+1. **Local Import Requirements**:
+   - In other languages import packages to an entire file or module,   
+     In MATLAB the scope of the package `import` statements is only one function or script, so a new import is needed within each function.  
+   - This approach leads to repetitive import statements, especially in files with many small functions.
+2. **Limited Sibling Function Access**:
+   - In other languages, functions within the same namespace, package, or class can call sibling functions without explicitly specifying the namespace.  However in MATLAB, sibling functions within the same namespace must fully express the namespace, including all parent namespaces. The only exception is if an import statement is used in each function, which would also have to fully enumerate ALL parent namespaces.
+   - This applies even to methods within the same class when referencing static methods.
+3. **Reduced Code Readability**:
+   - The need to specify full package paths without imports can make code less readable if not managed properly.
+4. **Rigid Directory Structure**: 
+   - The package path is also a folder hierarchy, and the package path must be fully enumerated repeatedly within the code. Consequently, any change in the package folder structure will break function calls internal to the package.
+   - Nesting existing code within a new parent package will break all internal function calls of the package. There is no precedent for this brittleness in other programing languages.
+   - For a large project with many internal function calls, this can require significant refactoring.
+   - MATLAB provides no tool for automating this refactoring.  [MATLAB Projects](https://www.mathworks.com/help/matlab/matlab_prog/manage-project-files.html#mw_535874f0-50f6-4a95-8569-9e72559ced41) provides some automatic refactoring for moving and renaming files, but those tools do not work when files are moved into packages.
+
+
 
 
 
