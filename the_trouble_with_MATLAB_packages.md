@@ -4,7 +4,7 @@ MATLAB packages are essential for [managing namespaces](https://www.mathworks.co
 
 
 
-#### Uniqueness of MATLAB's Approach
+### Uniqueness of MATLAB's Approach
 
 MATLAB's approach to packages and imports is distinct from most other programming languages:
 
@@ -18,7 +18,7 @@ MATLAB's approach to packages and imports is distinct from most other programmin
 
 
 
-#### Key MATLAB Deficiencies
+### Key MATLAB Deficiencies
 
 1. **Local Import Requirements**:
    - In other languages import packages to an entire file or module,   
