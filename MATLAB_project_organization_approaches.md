@@ -59,7 +59,7 @@ project_name/
     - Namespace is organized! The benefits of folder organization now extend to the MATLAB session auto complete as well.  This can make coding easier since the functions are organized
   - Disadvantages
     - In most cases, MATLAB package paths must be used in their entirety to call a function.   
-      [Work arounds](the_trouble_with_MATLAB_packages#Calling functions in packages) exist such as import statements, but unlike in Java in which an import statement's scope covers all functions and classes within a *<u>file</u>*, the MATLAB import scope convers only the function or script in which it is declared. 
+      [Work arounds](the_trouble_with_MATLAB_packages) exist such as import statements, but unlike in Java in which an import statement's scope covers all functions and classes within a *<u>file</u>*, the MATLAB import scope convers only the function or script in which it is declared. 
     - Consequently, you cannot change the package directory structure without revising the code in all affected function calls.
     - Unlike languages such as Java, the required 
     - The entire package path must be used when referencing a function, and there are few exceptions to this. There are exceptions to this, but each has a disadvantage.  This is a major disadvantage of MATLAB packages as compared to other programming languages.
