@@ -9,7 +9,6 @@ The `deplist.json` file is a JSON object with the following top-level fields:
 - `project_name`: (Required) The name of your project.
 - `version`: (Required) The version of your project.
 - `dependencies`: (Required) An array of dependency objects.
-- `global_installation_directory`: (Optional) Path for global installations.
 - `allow_later_versions`: (Optional) Boolean to allow later versions of dependencies.
 - `recursive_dependencies`: (Optional) Boolean to resolve dependencies recursively.
 
@@ -56,7 +55,6 @@ Here's an example `deplist.json` file:
       "installation": "global"
     }
   ],
-  "global_installation_directory": "C:/MatlabTools",
   "allow_later_versions": false,
   "recursive_dependencies": true
 }
