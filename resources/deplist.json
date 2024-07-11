@@ -1,37 +1,38 @@
 {
     "$schema": "depcharge_schema.json",
-    "project_name": "ExampleProject",
-    "version": "1.0.0",
-    "dependencies": [
-      {
-        "name": "UtilityLibrary",
-        "type": "git",
-        "url": "https://github.com/example/utility-library.git",
-        "version": "tag:v2.0",
-        "required_version": true,
-        "installation": "local"
-      },
-      {
-        "name": "LocalTool",
-        "type": "path",
-        "path": "../LocalTool",
-        "installation": "local"
-      },
-      {
-        "name": "FileExchangeTool",
-        "type": "zip",
-        "url": "https://www.mathworks.com/matlabcentral/fileexchange/download.zip",
-        "installation": "global"
-      },
-      {
-        "name": "SpecialSnowflake",
-        "type": "git",
-        "url": "https://github.com/example/special-snowflake.git",
-        "version": "branch:main",
-        "installation_script": "install_special_snowflake.m"
-      }
-    ],
-    "global_installation_directory": "C:/MatlabTools",
-    "allow_later_versions": false,
-    "recursive_dependencies": true
-  }
+  "project_name": "ExampleProject",
+  "version": "1.0.0",
+  "dependencies": [
+    {
+      "name": "UtilityLibrary",
+      "package": "utillib",
+      "type": "git",
+      "git_repo": "https://github.com/example/utility-library.git",
+      "git_tag": "tag:v2.0",
+      "required_version": true,
+      "installation": "local",
+      "update_strategy": "always",
+      "custom_handler": "project.depcharge.UtilLibHandler"
+    },
+    {
+      "name": "LocalTool",
+      "package": "localtool",
+      "type": "path",
+      "path": "${PROJECT_ROOT}/../LocalTool",
+      "version": "1.2.3",
+      "installation": "local",
+      "update_strategy": "if_not_exists"
+    },
+    {
+      "name": "FileExchangeTool",
+      "type": "zip",
+      "url": "https://www.mathworks.com/matlabcentral/fileexchange/download.zip",
+      "version": "2.1.0",
+      "installation": "global",
+      "retention": "30d"
+    }
+  ],
+  "allow_later_versions": false,
+  "recursive_dependencies": true,
+  "dependency_cache": "${PROJECT_ROOT}/_deps_cache"
+}
